@@ -1,0 +1,12 @@
+numpy
+sounddevice
+pyaudio
+requests
+aiohttp
+python-dotenv
+schedule
+loguru
+psutil
+openai-whisper
+openwakeword
+piper-tts
